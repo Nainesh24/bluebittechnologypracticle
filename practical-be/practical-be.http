@@ -1,0 +1,6 @@
+@practical_be_HostAddress = http://localhost:5259
+
+GET {{practical_be_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
